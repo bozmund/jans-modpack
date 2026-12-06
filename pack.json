@@ -1,8 +1,8 @@
 {
   "format": 1,
   "name": "Jan's Fabric 26.3",
-  "build": 13,
-  "version": "2026.11.16-3",
+  "build": 14,
+  "version": "2026.12.06",
   "minecraft": "26.3",
   "fabric_loader": "0.20.1",
   "recommended_memory_mb": 8192,
@@ -6220,13 +6220,13 @@
       "source": "modrinth"
     },
     {
-      "path": "mods/atum-2.3.0+26.3-fabric-jan4.jar",
-      "sha512": "dd917852f19922468bab9f1b4e2ab6d73a26b820a279f0b9733d885738a80eed2658814c19da599539ae6a8e7ae88a112317bb700cf8a224734337e5683a6804",
-      "size": 4903086,
-      "url": "https://github.com/bozmund/jans-modpack/releases/download/files/dd917852f1992246-atum-2.3.0+26.3-fabric-jan4.jar",
+      "path": "mods/atum-2.3.0+26.3-fabric-jan5.jar",
+      "sha512": "710d2f29fae68b08bee7ea431377130e0997fbccc3ec45e0b9a476adcd818e8fa5476bd483c057a16596948988af04f48ee342769ec1aaf6cad9b3fa8b1c76a4",
+      "size": 5024115,
+      "url": "https://github.com/bozmund/jans-modpack/releases/download/files/710d2f29fae68b08-atum-2.3.0+26.3-fabric-jan5.jar",
       "policy": "managed",
       "name": "Atum 2: Return to the Sands",
-      "version": "2.3.0+26.3-fabric-jan4",
+      "version": "2.3.0+26.3-fabric-jan5",
       "project": "atum",
       "mod_id": "atum",
       "source": "github"
@@ -7928,6 +7928,12 @@
     }
   ],
   "changelog": [
+    {
+      "build": 14,
+      "version": "2026.12.06",
+      "date": "2026-12-06",
+      "text": "Fix Atum camels: the rider floated in the air above the camel's back instead of sitting on it, camels had 32 health instead of 40, and feeding them (hay, wheat, apples, dates, cactus, golden carrots/apples) did nothing. Fix the game crashing when a sarcophagus chamber with four Nebu torches is right-clicked - Atum cast the client world to a server world while checking the difficulty for the pharaoh. Atum's oasis distribution restored to the original Atum values. Checked on Linux: seat height measured on a mounted camel (0.57 -> 1.375 blocks), feeding amounts measured at 4 health, and the crashing cast confirmed absent from the built jar."
+    },
     {
       "build": 13,
       "version": "2026.11.16-3",

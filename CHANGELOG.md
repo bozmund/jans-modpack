@@ -1,5 +1,9 @@
 # Jan's Fabric 26.3 changelog
 
+## 2026.12.06 (build 14, 2026-12-06)
+
+Fix Atum camels: the rider floated in the air above the camel's back instead of sitting on it, camels had 32 health instead of 40, and feeding them (hay, wheat, apples, dates, cactus, golden carrots/apples) did nothing. Fix the game crashing when a sarcophagus chamber with four Nebu torches is right-clicked - Atum cast the client world to a server world while checking the difficulty for the pharaoh. Atum's oasis distribution restored to the original Atum values. Checked on Linux: seat height measured on a mounted camel (0.57 -> 1.375 blocks), feeding amounts measured at 4 health, and the crashing cast confirmed absent from the built jar.
+
 ## 2026.11.16-3 (build 13, 2026-11-16)
 
 Fix Apotheosis right-click item effects: choosing the Stoneforming target (shift-right-click a stone block), Enlightened torch placing and gem use effects did nothing. Stoneforming now converts mined stone-type blocks to the chosen block; checked on Linux and Windows. Existing player settings are preserved.
