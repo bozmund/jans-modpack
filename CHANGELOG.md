@@ -1,5 +1,9 @@
 # Jan's Fabric 26.3 changelog
 
+## 2026.12.07 (build 15, 2026-12-07)
+
+Fix the game crashing when the Advancements screen is opened: Better Advancements could not fit a wide criterion list into the hover box and crashed the client instead of laying it out (Bumblezone 'Obtain all music discs' is enough to trigger it). Ships Better Advancements 0.6.0.78-jan1, checked on Linux over all 7614 pack advancements - the stock 0.6.0.78 crashes at a narrow hover box, this one does not. Your own Better Advancements settings are kept.
+
 ## 2026.12.06 (build 14, 2026-12-06)
 
 Fix Atum camels: the rider floated in the air above the camel's back instead of sitting on it, camels had 32 health instead of 40, and feeding them (hay, wheat, apples, dates, cactus, golden carrots/apples) did nothing. Fix the game crashing when a sarcophagus chamber with four Nebu torches is right-clicked - Atum cast the client world to a server world while checking the difficulty for the pharaoh. Atum's oasis distribution restored to the original Atum values. Checked on Linux: seat height measured on a mounted camel (0.57 -> 1.375 blocks), feeding amounts measured at 4 health, and the crashing cast confirmed absent from the built jar.

@@ -1,8 +1,8 @@
 {
   "format": 1,
   "name": "Jan's Fabric 26.3",
-  "build": 14,
-  "version": "2026.12.06",
+  "build": 15,
+  "version": "2026.12.07",
   "minecraft": "26.3",
   "fabric_loader": "0.20.1",
   "recommended_memory_mb": 8192,
@@ -5512,13 +5512,13 @@
       "source": "modrinth"
     },
     {
-      "path": "mods/BetterAdvancements-Fabric-26.3-0.6.0.78.jar",
-      "sha512": "d116005463f81147d714e000c1eb2c52173bdae57ab756a212059cd8c8d7533ba82027968a0a0cd65a827f724ad14c6501d1362d7328f9dc3d9971e19596e350",
-      "size": 105934,
-      "url": "https://github.com/bozmund/jans-modpack/releases/download/files/d116005463f81147-BetterAdvancements-Fabric-26.3-0.6.0.78.jar",
+      "path": "mods/BetterAdvancements-Fabric-26.3-0.6.0.78-jan1.jar",
+      "sha512": "8fc0566d80f285e15025e4f47002c252bab550e27c9c773cbadcec615271bda08fae52cf9defe94762a251fccd5f969b03969a3f43ac2907ad8d26d6d34091e2",
+      "size": 105946,
+      "url": "https://github.com/bozmund/jans-modpack/releases/download/files/8fc0566d80f285e1-BetterAdvancements-Fabric-26.3-0.6.0.78-jan1.jar",
       "policy": "managed",
       "name": "Better Advancements",
-      "version": "0.6.0.78",
+      "version": "0.6.0.78-jan1",
       "project": "betteradvancements",
       "mod_id": "betteradvancements",
       "source": "github"
@@ -7928,6 +7928,12 @@
     }
   ],
   "changelog": [
+    {
+      "build": 15,
+      "version": "2026.12.07",
+      "date": "2026-12-07",
+      "text": "Fix the game crashing when the Advancements screen is opened: Better Advancements could not fit a wide criterion list into the hover box and crashed the client instead of laying it out (Bumblezone 'Obtain all music discs' is enough to trigger it). Ships Better Advancements 0.6.0.78-jan1, checked on Linux over all 7614 pack advancements - the stock 0.6.0.78 crashes at a narrow hover box, this one does not. Your own Better Advancements settings are kept."
+    },
     {
       "build": 14,
       "version": "2026.12.06",
